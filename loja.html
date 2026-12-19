@@ -45,6 +45,18 @@
         margin-top: auto;
         align-self: flex-start;
       }
+
+      .shop-product-card {
+        padding: 0;
+      }
+
+      .shop-product-card .card-body {
+        align-items: flex-start;
+      }
+
+      .shop-product-card .price {
+        margin: 0.25rem 0 1rem;
+      }
     </style>
   </head>
 
@@ -95,6 +107,26 @@
             <h2 id="produtos-titulo">Produtos</h2>
           </div>
           <div class="grid">
+            <article class="card shop-card shop-product-card">
+              <div class="card-media">
+                <img
+                  src="assets/img/piteira_de_vidro_7cm_02-78f4b616-025gwxtz67.webp"
+                  alt="Piteira de vidro de 7 cm"
+                  loading="lazy"
+                  width="500"
+                  height="500"
+                />
+              </div>
+              <div class="card-body">
+                <span class="tag">Acessório</span>
+                <h3>Piteira de vidro 7 cm</h3>
+                <span class="price">R$ 5,00 <small>a unidade</small></span>
+                <a class="btn btn-primary" href="contato.html">
+                  Tenho interesse
+                </a>
+              </div>
+            </article>
+
             <article class="card shop-card">
               <span class="tag">Vestuário</span>
               <h3>Camiseta Tormenta MC</h3>
