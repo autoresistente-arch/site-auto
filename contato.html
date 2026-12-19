@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- saved from url=(0043)https://autoresistente2.netlify.app/contato -->
 <html lang="pt-BR">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
@@ -45,14 +44,14 @@
       }
     </style>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
     <script>
       emailjs.init({
         publicKey: "mRa3yNgSscZWdA6fY",
       });
+
       document.addEventListener("DOMContentLoaded", function () {
-        console.log("Página carregada!");
         document
           .getElementById("form-contato")
           .addEventListener("submit", async (event) => {
@@ -74,8 +73,30 @@
                 email: document.getElementById("email").value,
               });
 
-              event.target.reset();
+              const SUPABASE_URL = "https://nfopcyvavxinfjhnzpif.supabase.co";
+              const db = window.supabase.createClient(
+                SUPABASE_URL,
+                "sb_publishable_hJD7nFQnT-iZUfl8FvORmg_5i8IKM3d",
+              );
 
+              const { data, error } = await db
+                .from("log_email")
+                .insert([
+                  {
+                    sucesso: true,
+                    email: document.getElementById("email").value,
+                    msg_error: "",
+                  },
+                ])
+                .select();
+
+              if (error) {
+                console.error("Erro ao salvar:", error.message);
+              } else {
+                console.log("Registro inserido:", data);
+              }
+
+              event.target.reset();
               alert("E-mail enviado com sucesso!");
             } catch (error) {
               alert("Erro ao enviar. Tente novamente.");
@@ -96,7 +117,7 @@
     >
     <header class="site-header">
       <div class="wrap">
-        <a class="brand" href="https://autoresistente2.netlify.app/"
+        <a class="brand" href=""
           >Tormenta <span>MC</span></a
         >
         <button
@@ -110,13 +131,13 @@
         </button>
         <nav class="main-nav" id="main-nav" aria-label="Principal">
           <ul>
-            <li><a href="https://autoresistente2.netlify.app/">Início</a></li>
+            <li><a href="">Início</a></li>
             <li>
-              <a href="https://autoresistente2.netlify.app/musicas">Músicas</a>
+              <a href="">Músicas</a>
             </li>
-            <li><a href="https://autoresistente2.netlify.app/loja">Loja</a></li>
+            <li><a href="">Loja</a></li>
             <li>
-              <a href="https://autoresistente2.netlify.app/sobre">Sobre</a>
+              <a href="">Sobre</a>
             </li>
             <li>
               <a
@@ -234,7 +255,7 @@
       <div class="wrap">
         <div class="footer-grid">
           <div>
-            <a class="brand" href="https://autoresistente2.netlify.app/"
+            <a class="brand" href=""
               >Tormenta <span>MC</span></a
             >
             <p>Rap, capoeira e experimentação direto da Ilha da Magia.</p>
@@ -242,20 +263,20 @@
           <div>
             <h2>Navegação</h2>
             <ul>
-              <li><a href="https://autoresistente2.netlify.app/">Início</a></li>
+              <li><a href="">Início</a></li>
               <li>
-                <a href="https://autoresistente2.netlify.app/musicas"
+                <a href=""
                   >Músicas</a
                 >
               </li>
               <li>
-                <a href="https://autoresistente2.netlify.app/loja">Loja</a>
+                <a href="">Loja</a>
               </li>
               <li>
-                <a href="https://autoresistente2.netlify.app/sobre">Sobre</a>
+                <a href="">Sobre</a>
               </li>
               <li>
-                <a href="https://autoresistente2.netlify.app/contato"
+                <a href=""
                   >Contato</a
                 >
               </li>
@@ -329,7 +350,7 @@
               >Maurício Silva Dev</a
             >
             ·
-            <a href="https://autoresistente2.netlify.app/contato#conteudo"
+            <a href=""
               >Voltar ao topo ↑</a
             >
           </p>
