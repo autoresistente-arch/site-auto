@@ -42,6 +42,32 @@
           url("assets/img/fundo.jpg") center top / cover no-repeat fixed,
           var(--bg);
       }
+
+      .contact-list .contact-icon {
+        width: 36px;
+        height: 36px;
+        flex: 0 0 36px;
+        display: grid;
+        place-items: center;
+        border-radius: 10px;
+        background: rgba(61, 232, 208, 0.1);
+        color: var(--cyan);
+      }
+
+      .contact-list .contact-icon svg {
+        width: 21px;
+        height: 21px;
+      }
+
+      .contact-list .youtube-icon {
+        background: rgba(255, 61, 61, 0.12);
+        color: #ff4b4b;
+      }
+
+      .contact-list .spotify-icon {
+        background: rgba(30, 215, 96, 0.12);
+        color: #1ed760;
+      }
     </style>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -169,36 +195,46 @@
             <h2>Canais</h2>
             <ul class="contact-list">
               <li>
-                <a href="mailto:autoresistente@gmail.com"
-                  ><img
-                    src="./Contato — Tormenta MC_files/email.png"
-                    alt=""
-                  /><span
-                    ><small>E-mail</small>autoresistente@gmail.com</span
-                  ></a
-                >
+                <a href="mailto:autoresistente@gmail.com">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="2" />
+                      <path d="m3 6 9 7 9-7" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                  </span>
+                  <span><small>E-mail</small>autoresistente@gmail.com</span>
+                </a>
               </li>
               <li>
                 <a
                   href="https://www.youtube.com/@toormenta"
                   target="_blank"
                   rel="noopener"
-                  ><img
-                    src="./Contato — Tormenta MC_files/logo-youtube.png"
-                    alt=""
-                  /><span><small>YouTube</small>@toormenta</span></a
                 >
+                  <span class="contact-icon youtube-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23 12s0-3.6-.46-5.3c-.25-.93-1-1.68-1.93-1.93C18.9 4.3 12 4.3 12 4.3s-6.9 0-8.61.47c-.93.25-1.68 1-1.93 1.93C1 8.4 1 12 1 12s0 3.6.46 5.3c.25.93 1 1.68 1.93 1.93 1.71.47 8.61.47 8.61.47s6.9 0 8.61-.47c.93-.25 1.68-1 1.93-1.93C23 15.6 23 12 23 12Zm-14 3.7V8.3l7 3.7-7 3.7Z" />
+                    </svg>
+                  </span>
+                  <span><small>YouTube</small>@toormenta</span>
+                </a>
               </li>
               <li>
                 <a
                   href="https://open.spotify.com/intl-pt/artist/2NZoeSM0OEeNVUEhRuqI0m"
                   target="_blank"
                   rel="noopener"
-                  ><img
-                    src="./Contato — Tormenta MC_files/logo-spotfy.jpg"
-                    alt=""
-                  /><span><small>Spotify</small>Tormenta MC</span></a
                 >
+                  <span class="contact-icon spotify-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                      <circle cx="12" cy="12" r="10" fill="currentColor" />
+                      <path d="M7 9.2c3.3-1 7.2-.7 10 1" stroke="#081014" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M7.5 12.3c2.8-.8 6-.5 8.4.8" stroke="#081014" stroke-width="1.5" stroke-linecap="round" />
+                      <path d="M8 15c2.2-.5 4.6-.3 6.5.6" stroke="#081014" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span><small>Spotify</small>Tormenta MC</span>
+                </a>
               </li>
             </ul>
           </div>
