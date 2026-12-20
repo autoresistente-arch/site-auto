@@ -258,8 +258,14 @@
               <div class="card-body">
                 <span class="tag">Acessório</span>
                 <h3>Piteira de vidro 7 cm</h3>
-                <span class="price">R$ 5,00 <small>a unidade</small></span>
-                <button class="btn btn-primary" type="button" data-add-to-cart="piteira">
+                <span class="price" data-product-price="piteira"
+                  >R$ 5,00 <small>a unidade</small></span
+                >
+                <button
+                  class="btn btn-primary"
+                  type="button"
+                  data-add-to-cart="piteira"
+                >
                   Adicionar ao carrinho
                 </button>
               </div>
@@ -274,13 +280,21 @@
                   width="500"
                   height="500"
                 />
-                <span class="tabest-weight-label" aria-label="25 gramas">25g</span>
+                <span class="tabest-weight-label" aria-label="25 gramas"
+                  >25g</span
+                >
               </div>
               <div class="card-body">
                 <span class="tag">Tabaco</span>
                 <h3>Tabest Virginia Gold 25 g</h3>
-                <span class="price">R$ 16,00 <small>a unidade</small></span>
-                <button class="btn btn-primary" type="button" data-add-to-cart="tabest">
+                <span class="price" data-product-price="tabest"
+                  >R$ 16,00 <small>a unidade</small></span
+                >
+                <button
+                  class="btn btn-primary"
+                  type="button"
+                  data-add-to-cart="tabest"
+                >
                   Adicionar ao carrinho
                 </button>
               </div>
@@ -290,7 +304,7 @@
               <div class="card-media">
                 <img
                   src="assets/img/lupulo.jpg"
-                  alt="Smoke Hops, lúpulo para blend"
+                  alt="Lúpulo Smoke Hops para blend"
                   loading="lazy"
                   width="500"
                   height="500"
@@ -298,14 +312,19 @@
               </div>
               <div class="card-body">
                 <span class="tag">Lúpulo</span>
-                <h3>Smoke Hops</h3>
-                <span class="price">R$ 15,00 <small>a unidade</small></span>
-                <button class="btn btn-primary" type="button" data-add-to-cart="lupulo">
+                <h3>Lúpulo Smoke Hops</h3>
+                <span class="price" data-product-price="lupulo"
+                  >R$ 15,00 <small>a unidade</small></span
+                >
+                <button
+                  class="btn btn-primary"
+                  type="button"
+                  data-add-to-cart="lupulo"
+                >
                   Adicionar ao carrinho
                 </button>
               </div>
             </article>
-
           </div>
         </div>
       </section>
@@ -322,7 +341,11 @@
             <p><strong id="cart-count">0</strong> itens</p>
           </div>
           <div class="panel shop-cart-panel">
-            <ul id="cart-items" class="cart-items" aria-label="Produtos no carrinho"></ul>
+            <ul
+              id="cart-items"
+              class="cart-items"
+              aria-label="Produtos no carrinho"
+            ></ul>
             <div class="cart-summary">
               <p>Subtotal dos produtos</p>
               <strong id="cart-subtotal">R$ 0,00</strong>
@@ -354,14 +377,30 @@
           </div>
           <div class="panel shop-cart-panel">
             <p class="checkout-note">
-              Informe seus dados para montarmos o pedido. O valor do frete e o
-              pagamento serão confirmados pelo WhatsApp antes da conclusão.
+              Informe seus dados de contato e entrega. O frete ainda será
+              combinado após o pagamento.
             </p>
             <form id="checkout-form" class="checkout-form" novalidate>
               <div class="checkout-grid">
                 <div class="field">
                   <label for="customer-name">Nome completo</label>
-                  <input id="customer-name" name="name" autocomplete="name" required />
+                  <input
+                    id="customer-name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="customer-email">E-mail</label>
+                  <input
+                    id="customer-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="254"
+                    required
+                  />
                 </div>
                 <div class="field">
                   <label for="customer-phone">Seu WhatsApp</label>
@@ -418,7 +457,9 @@
                   <input id="customer-number" name="number" required />
                 </div>
                 <div class="field">
-                  <label for="customer-complement">Complemento (opcional)</label>
+                  <label for="customer-complement"
+                    >Complemento (opcional)</label
+                  >
                   <input
                     id="customer-complement"
                     name="complement"
@@ -443,32 +484,29 @@
                     required
                   />
                 </div>
-                <div class="field field-full">
-                  <label for="payment-method">Preferência de pagamento</label>
-                  <select id="payment-method" name="payment" required>
-                    <option value="">Selecione uma opção</option>
-                    <option value="Pix">Pix</option>
-                    <option value="Link de pagamento">Link de pagamento</option>
-                  </select>
-                </div>
               </div>
               <label class="age-confirmation">
                 <input id="age-confirmation" type="checkbox" required />
                 <span>Confirmo que tenho 18 anos ou mais.</span>
               </label>
               <p class="checkout-note">
-                Não informe dados de cartão neste formulário. Se escolher link
-                de pagamento, ele será combinado pelo WhatsApp.
+                Você será redirecionado ao ambiente seguro do Mercado Pago para
+                escolher a forma de pagamento. Não informe dados de cartão aqui.
               </p>
               <div>
                 <button class="btn btn-primary" type="submit">
-                  Validar e preparar pedido
+                  Continuar para pagamento
                 </button>
                 <button class="btn btn-ghost" id="checkout-back" type="button">
                   Voltar ao carrinho
                 </button>
               </div>
-              <p id="checkout-status" class="checkout-status" role="status" aria-live="polite"></p>
+              <p
+                id="checkout-status"
+                class="checkout-status"
+                role="status"
+                aria-live="polite"
+              ></p>
             </form>
           </div>
         </div>
@@ -588,10 +626,20 @@
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
     <script>
+      const localHosts = ["localhost", "127.0.0.1"];
+      const currentHost = window.location.hostname;
+      const isStagingSite =
+        currentHost === "loja-api-staging.ss-mauricio-developer.workers.dev";
+      const storeApiOrigin = localHosts.includes(window.location.hostname)
+        ? "http://localhost:8787"
+        : isStagingSite
+          ? window.location.origin
+          : "https://loja-api.ss-mauricio-developer.workers.dev";
+      const storeApi = `${storeApiOrigin}/api`;
       const storeProducts = {
-        piteira: { name: "Piteira de vidro 7 cm", price: 500 },
-        tabest: { name: "Tabest Virginia Gold 25 g", price: 1600 },
-        lupulo: { name: "Smoke Hops", price: 1500 },
+        piteira: { name: "Piteira de vidro 7 cm", price: 500, databaseId: null, stock: 0 },
+        tabest: { name: "Tabest Virginia Gold 25 g", price: 1600, databaseId: null, stock: 0 },
+        lupulo: { name: "Lúpulo Smoke Hops", price: 1500, databaseId: null, stock: 0 },
       };
       const storeCart = new Map();
       const currency = new Intl.NumberFormat("pt-BR", {
@@ -603,6 +651,60 @@
       const checkoutSection = document.getElementById("checkout");
       const checkoutForm = document.getElementById("checkout-form");
       const checkoutStatus = document.getElementById("checkout-status");
+
+      async function loadStoreProducts() {
+        try {
+          const response = await fetch(`${storeApi}/products`);
+          if (!response.ok) {
+            throw new Error("Não foi possível carregar os produtos.");
+          }
+
+          const products = await response.json();
+          const unavailableProducts = [];
+          Object.entries(storeProducts).forEach(([key, product]) => {
+            const databaseProduct = products.find(
+              (item) => item.name === product.name,
+            );
+            product.databaseId = databaseProduct?.id ?? null;
+            product.stock = databaseProduct?.stock ?? 0;
+            if (!databaseProduct) {
+              unavailableProducts.push(product.name);
+            }
+            if (databaseProduct) {
+              product.price = databaseProduct.price_cents;
+              const priceLabel = document.querySelector(
+                `[data-product-price="${key}"]`,
+              );
+              priceLabel.replaceChildren(
+                document.createTextNode(
+                  `${currency.format(product.price / 100)} `,
+                ),
+                Object.assign(document.createElement("small"), {
+                  textContent: "a unidade",
+                }),
+              );
+            }
+
+            document
+              .querySelector(`[data-add-to-cart="${key}"]`)
+              .toggleAttribute(
+                "disabled",
+                !databaseProduct || databaseProduct.stock < 1,
+              );
+          });
+          if (unavailableProducts.length > 0) {
+            cartFeedback.textContent =
+              `Produtos não cadastrados para compra: ${unavailableProducts.join(", ")}.`;
+          }
+          renderStoreCart();
+        } catch {
+          document
+            .querySelectorAll("[data-add-to-cart]")
+            .forEach((button) => button.setAttribute("disabled", ""));
+          cartFeedback.textContent =
+            "Não foi possível carregar os produtos. Tente novamente mais tarde.";
+        }
+      }
 
       function renderStoreCart() {
         cartItemsElement.replaceChildren();
@@ -631,8 +733,13 @@
           decrease.className = "btn btn-ghost";
           decrease.type = "button";
           decrease.textContent = "−";
-          decrease.setAttribute("aria-label", `Remover uma unidade de ${product.name}`);
-          decrease.addEventListener("click", () => updateStoreCart(productId, -1));
+          decrease.setAttribute(
+            "aria-label",
+            `Remover uma unidade de ${product.name}`,
+          );
+          decrease.addEventListener("click", () =>
+            updateStoreCart(productId, -1),
+          );
 
           const quantityLabel = document.createElement("span");
           quantityLabel.textContent = String(quantity);
@@ -642,8 +749,13 @@
           increase.className = "btn btn-ghost";
           increase.type = "button";
           increase.textContent = "+";
-          increase.setAttribute("aria-label", `Adicionar uma unidade de ${product.name}`);
-          increase.addEventListener("click", () => updateStoreCart(productId, 1));
+          increase.setAttribute(
+            "aria-label",
+            `Adicionar uma unidade de ${product.name}`,
+          );
+          increase.addEventListener("click", () =>
+            updateStoreCart(productId, 1),
+          );
 
           controls.append(decrease, quantityLabel, increase);
           item.append(details, controls);
@@ -658,12 +770,24 @@
         }
 
         document.getElementById("cart-count").textContent = String(itemCount);
-        document.getElementById("cart-subtotal").textContent = currency.format(subtotal / 100);
-        document.getElementById("checkout-open").disabled = storeCart.size === 0;
+        document.getElementById("cart-subtotal").textContent = currency.format(
+          subtotal / 100,
+        );
+        document.getElementById("checkout-open").disabled =
+          storeCart.size === 0;
       }
 
       function updateStoreCart(productId, change) {
+        const product = storeProducts[productId];
+        if (!product || !product.databaseId) {
+          return;
+        }
         const quantity = (storeCart.get(productId) || 0) + change;
+        if (quantity > product.stock) {
+          cartFeedback.textContent =
+            `Estoque disponível para ${product.name}: ${product.stock} unidade(s).`;
+          return;
+        }
         if (quantity > 0) {
           storeCart.set(productId, quantity);
         } else {
@@ -678,18 +802,40 @@
         button.addEventListener("click", () => {
           const productId = button.dataset.addToCart;
           if (!Object.prototype.hasOwnProperty.call(storeProducts, productId)) {
-            cartFeedback.textContent = "Não foi possível adicionar esse produto.";
+            cartFeedback.textContent =
+              "Não foi possível adicionar esse produto.";
+            return;
+          }
+          if (!storeProducts[productId].databaseId) {
+            cartFeedback.textContent =
+              "Este produto não está disponível para compra no momento.";
+            return;
+          }
+          if (
+            (storeCart.get(productId) || 0) >= storeProducts[productId].stock
+          ) {
+            cartFeedback.textContent =
+              `Estoque disponível para ${storeProducts[productId].name}: ${storeProducts[productId].stock} unidade(s).`;
             return;
           }
           storeCart.set(productId, (storeCart.get(productId) || 0) + 1);
           renderStoreCart();
+          window.clearTimeout(Number(button.dataset.resetTimer));
+          button.textContent = "Adicionado!";
+          button.dataset.resetTimer = String(
+            window.setTimeout(() => {
+              button.textContent = "Adicionar ao carrinho";
+              delete button.dataset.resetTimer;
+            }, 1500),
+          );
           cartFeedback.textContent = `${storeProducts[productId].name} adicionado ao carrinho.`;
         });
       });
 
       document.getElementById("checkout-open").addEventListener("click", () => {
         if (storeCart.size === 0) {
-          cartFeedback.textContent = "Adicione pelo menos um produto ao carrinho.";
+          cartFeedback.textContent =
+            "Adicione pelo menos um produto ao carrinho.";
           return;
         }
         checkoutSection.hidden = false;
@@ -698,36 +844,45 @@
 
       document.getElementById("checkout-back").addEventListener("click", () => {
         checkoutSection.hidden = true;
-        document.getElementById("carrinho").scrollIntoView({ behavior: "smooth" });
+        document
+          .getElementById("carrinho")
+          .scrollIntoView({ behavior: "smooth" });
       });
 
-      document.getElementById("customer-cep").addEventListener("input", (event) => {
-        const digits = event.target.value.replace(/\D/g, "").slice(0, 8);
-        event.target.value = digits.length > 5
-          ? `${digits.slice(0, 5)}-${digits.slice(5)}`
-          : digits;
-      });
+      document
+        .getElementById("customer-cep")
+        .addEventListener("input", (event) => {
+          const digits = event.target.value.replace(/\D/g, "").slice(0, 8);
+          event.target.value =
+            digits.length > 5
+              ? `${digits.slice(0, 5)}-${digits.slice(5)}`
+              : digits;
+        });
 
-      document.getElementById("customer-phone").addEventListener("input", (event) => {
-        const rawPhone = event.target.value.trim();
-        let digits = rawPhone.replace(/\D/g, "");
-        if (rawPhone.startsWith("+55")) {
-          digits = digits.slice(2);
-        }
-        digits = digits.slice(0, 11);
+      document
+        .getElementById("customer-phone")
+        .addEventListener("input", (event) => {
+          const rawPhone = event.target.value.trim();
+          let digits = rawPhone.replace(/\D/g, "");
+          if (rawPhone.startsWith("+55")) {
+            digits = digits.slice(2);
+          }
+          digits = digits.slice(0, 11);
 
-        if (digits.length <= 2) {
-          event.target.value = digits ? `(${digits}` : "";
-        } else if (digits.length <= 7) {
-          event.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
-        } else {
-          event.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
-        }
-      });
+          if (digits.length <= 2) {
+            event.target.value = digits ? `(${digits}` : "";
+          } else if (digits.length <= 7) {
+            event.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
+          } else {
+            event.target.value = `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
+          }
+        });
 
-      document.getElementById("customer-state").addEventListener("input", (event) => {
-        event.target.value = event.target.value.toUpperCase();
-      });
+      document
+        .getElementById("customer-state")
+        .addEventListener("input", (event) => {
+          event.target.value = event.target.value.toUpperCase();
+        });
 
       function clearPreparedOrder() {
         checkoutStatus.textContent = "";
@@ -736,53 +891,91 @@
       checkoutForm.addEventListener("input", clearPreparedOrder);
       checkoutForm.addEventListener("change", clearPreparedOrder);
 
-      checkoutForm.addEventListener("submit", (event) => {
+      checkoutForm.addEventListener("submit", async (event) => {
         event.preventDefault();
         if (!checkoutForm.checkValidity()) {
-          checkoutStatus.textContent = "Preencha todos os campos obrigatórios e confirme que tem 18 anos ou mais.";
+          checkoutStatus.textContent =
+            "Preencha todos os campos obrigatórios e confirme que tem 18 anos ou mais.";
           checkoutForm.reportValidity();
           return;
         }
         if (storeCart.size === 0) {
-          checkoutStatus.textContent = "Seu carrinho está vazio. Adicione produtos antes de enviar o pedido.";
+          checkoutStatus.textContent =
+            "Seu carrinho está vazio. Adicione produtos antes de enviar o pedido.";
           return;
         }
 
         const formData = new FormData(checkoutForm);
-        const subtotal = Array.from(storeCart.entries()).reduce(
-          (total, [productId, quantity]) => total + storeProducts[productId].price * quantity,
-          0,
+        const submitButton = checkoutForm.querySelector(
+          'button[type="submit"]',
         );
-        const orderLines = Array.from(storeCart.entries()).map(([productId, quantity]) => {
-          const product = storeProducts[productId];
-          return `- ${product.name}: ${quantity} × ${currency.format(product.price / 100)} = ${currency.format((product.price * quantity) / 100)}`;
-        });
-        const address = [
-          `${formData.get("street")}, ${formData.get("number")}`,
-          formData.get("complement") ? `Complemento: ${formData.get("complement")}` : "",
-          `Bairro: ${formData.get("neighborhood")}`,
-          `${formData.get("city")} - ${formData.get("state")}`,
-          `CEP: ${formData.get("cep")}`,
-        ].filter(Boolean).join("\n");
-        const message = [
-          "Olá! Gostaria de fazer este pedido:",
-          "",
-          ...orderLines,
-          "",
-          `Subtotal dos produtos: ${currency.format(subtotal / 100)}`,
-          "Frete: aguardo confirmação.",
-          "",
-          `Nome: ${formData.get("name")}`,
-          `Meu WhatsApp: ${formData.get("phone")}`,
-          `Endereço de entrega:\n${address}`,
-          `Preferência de pagamento: ${formData.get("payment")}`,
-          "Confirmo que tenho 18 anos ou mais.",
-        ].join("\n");
-        const whatsappUrl = `https://wa.me/5548991510965?text=${encodeURIComponent(message)}`;
-        window.location.assign(whatsappUrl);
+        submitButton.disabled = true;
+        checkoutStatus.textContent = "Preparando o pagamento...";
+
+        try {
+          const response = await fetch(`${storeApi}/checkout`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              items: Array.from(storeCart.entries()).map(
+                ([productId, quantity]) => ({
+                  product_id: storeProducts[productId].databaseId,
+                  quantity,
+                }),
+              ),
+              customer_name: formData.get("name"),
+              customer_email: formData.get("email"),
+              customer_phone: formData.get("phone"),
+              shipping_address: {
+                postal_code: formData.get("cep"),
+                state: formData.get("state"),
+                street: formData.get("street"),
+                number: formData.get("number"),
+                complement: formData.get("complement"),
+                neighborhood: formData.get("neighborhood"),
+                city: formData.get("city"),
+              },
+              age_confirmed: document.getElementById("age-confirmation").checked,
+            }),
+          });
+          const data = await response.json();
+          if (!response.ok || typeof data.checkout_url !== "string") {
+            throw new Error(data.error || "Não foi possível iniciar o pagamento.");
+          }
+
+          const checkoutUrl = new URL(data.checkout_url);
+          const trustedPaymentHost =
+            checkoutUrl.hostname === "mercadopago.com.br" ||
+            checkoutUrl.hostname.endsWith(".mercadopago.com.br") ||
+            checkoutUrl.hostname === "mercadopago.com" ||
+            checkoutUrl.hostname.endsWith(".mercadopago.com");
+          if (checkoutUrl.protocol !== "https:" || !trustedPaymentHost) {
+            throw new Error("O servidor retornou um endereço de pagamento inválido.");
+          }
+          window.location.assign(checkoutUrl.href);
+        } catch (error) {
+          checkoutStatus.textContent =
+            error instanceof Error
+              ? error.message
+              : "Não foi possível iniciar o pagamento. Tente novamente.";
+          submitButton.disabled = false;
+        }
       });
 
       renderStoreCart();
+      if (window.location.protocol === "file:") {
+        document
+          .querySelectorAll("[data-add-to-cart]")
+          .forEach((button) => button.setAttribute("disabled", ""));
+        cartFeedback.textContent =
+          "Abra a loja por http://localhost:5500 com o Worker local ativo; não abra o arquivo diretamente.";
+      } else {
+        loadStoreProducts();
+      }
+      if (new URLSearchParams(window.location.search).has("pagamento")) {
+        cartFeedback.textContent =
+          "Você voltou do checkout. A confirmação do pagamento será verificada pelo Mercado Pago.";
+      }
     </script>
   </body>
 </html>
